@@ -1,0 +1,33 @@
+body {
+    background-color: rgb(46, 84, 165);
+    color: rgb(209, 200, 200);
+    font-family: "Chakra Petch", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 500px ;
+    margin: 0;
+}
+
+button {
+    background-color: rgb(35, 68, 139);
+    color: rgb(209, 200, 200);
+    font-family: "Chakra Petch", sans-serif;
+}
+
+.passo{
+    display: none;
+}
+
+.passo.ativo {
+    display: block;
+}
+
+main {
+    text-align: center;
+    max-width: 90%;
+}
+
+img {
+    max-width: 60%;
+}
